@@ -1,0 +1,24 @@
+{
+  "id": "croket-support-api",
+  "name": "API Soporte CroketWorld",
+  "version": "1.0.0",
+  "kind": "HttpApi",
+  "description": "Conector HTTP para consultar documentación, traducciones y estado de soporte CroketAI (autogenera interfaz de contrato).",
+  "author": "CroketWorld",
+  "baseUrl": "https://support.croket.tech/api/croketai",
+  "chatCommands": ["/support-status", "/support-docs"],
+  "endpoints": [
+    {
+      "name": "get-status",
+      "httpMethod": "GET",
+      "path": "/status",
+      "description": "Obtiene el estado de los servicios de soporte."
+    },
+    {
+      "name": "search-docs",
+      "httpMethod": "POST",
+      "path": "/docs/search",
+      "description": "Busca artículos técnicos de CroketAI."
+    }
+  ]
+}

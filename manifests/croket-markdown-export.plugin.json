@@ -1,0 +1,9 @@
+{
+  "id": "croket-markdown-export",
+  "name": "Exportador Markdown/PDF",
+  "version": "1.0.0",
+  "kind": "Skill",
+  "description": "Exporta conversaciones con índice y formato de código resaltado.",
+  "author": "CroketWorld",
+  "chatCommands": ["/export-md", "/export-pdf"]
+}

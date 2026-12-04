@@ -1,0 +1,11 @@
+{
+  "id": "croket-mcp-bridge",
+  "name": "Puente Servidores MCP",
+  "version": "1.0.0",
+  "kind": "McpServer",
+  "description": "Conector oficial MCP para herramientas locales y remotas en CroketAI.",
+  "author": "CroketWorld",
+  "mcpTransport": "Stdio",
+  "mcpArguments": ["--stdio"],
+  "chatCommands": ["/mcp-list", "/mcp-call"]
+}

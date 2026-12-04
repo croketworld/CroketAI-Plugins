@@ -1,0 +1,9 @@
+{
+  "id": "croket-git-review",
+  "name": "Revisor Git Local",
+  "version": "1.0.0",
+  "kind": "Skill",
+  "description": "Analiza diffs locales y sugiere mensajes de commit deterministas.",
+  "author": "CroketWorld",
+  "chatCommands": ["/git-review", "/git-commit-msg"]
+}
