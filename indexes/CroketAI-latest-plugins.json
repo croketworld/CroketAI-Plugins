@@ -1,27 +1,33 @@
 {
   "appName": "CroketAI",
   "appVersion": "1.0.0",
-  "updatedAtUtc": "2026-12-04T06:35:00Z",
+  "updatedAtUtc": "2026-12-27T03:00:00Z",
   "plugins": [
     {
       "id": "croket-markdown-export",
       "name": "Exportador Markdown/PDF",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kind": "Skill",
       "description": "Exporta conversaciones con índice y formato de código resaltado.",
       "downloadUrl": "https://raw.githubusercontent.com/croketworld/CroketAI-Plugins/main/manifests/croket-markdown-export.plugin.json",
       "author": "CroketWorld",
-      "chatCommands": ["/export-md", "/export-pdf"]
+      "chatCommands": [
+        "/export-md",
+        "/export-pdf"
+      ]
     },
     {
       "id": "croket-git-review",
       "name": "Revisor Git Local",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "kind": "Skill",
       "description": "Analiza diffs locales y sugiere mensajes de commit deterministas.",
       "downloadUrl": "https://raw.githubusercontent.com/croketworld/CroketAI-Plugins/main/manifests/croket-git-review.plugin.json",
       "author": "CroketWorld",
-      "chatCommands": ["/git-review", "/git-commit-msg"]
+      "chatCommands": [
+        "/git-review",
+        "/git-commit-msg"
+      ]
     },
     {
       "id": "croket-mcp-bridge",
@@ -31,7 +37,10 @@
       "description": "Conector oficial MCP para herramientas locales y remotas en CroketAI.",
       "downloadUrl": "https://raw.githubusercontent.com/croketworld/CroketAI-Plugins/main/manifests/croket-mcp-bridge.plugin.json",
       "author": "CroketWorld",
-      "chatCommands": ["/mcp-list", "/mcp-call"]
+      "chatCommands": [
+        "/mcp-list",
+        "/mcp-call"
+      ]
     },
     {
       "id": "croket-support-api",
@@ -41,7 +50,10 @@
       "description": "Conector HTTP para consultar documentación y estado de soporte CroketAI (contrato autogenerable).",
       "downloadUrl": "https://raw.githubusercontent.com/croketworld/CroketAI-Plugins/main/manifests/croket-support-api.plugin.json",
       "author": "CroketWorld",
-      "chatCommands": ["/support-status", "/support-docs"]
+      "chatCommands": [
+        "/support-status",
+        "/support-docs"
+      ]
     }
   ]
 }
