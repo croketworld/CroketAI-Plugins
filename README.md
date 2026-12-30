@@ -10,7 +10,7 @@
 
 Este repositorio es el catálogo de extensiones para CroketAI. Contiene una lista de plugins y una ficha con los datos de cada uno.
 
-> **En preparación.** CroketAI todavía no se puede descargar. Aquí solo están las fichas; las extensiones no incluyen código.
+> **En preparación.** CroketAI todavía no se puede descargar. El exportador y el revisor ya tienen contenido; de los otros dos solo está la ficha.
 
 [Extensiones](#es-extensiones) · [Cómo funciona](#es-funcionamiento) · [Créditos y licencia](#es-licencia)
 
@@ -32,6 +32,17 @@ Este repositorio es el catálogo de extensiones para CroketAI. Contiene una list
 - [`indexes/CroketAI-1.0.0-plugins.json`](indexes/CroketAI-1.0.0-plugins.json) es la lista para una versión concreta.
 - [`indexes/CroketAI-latest-plugins.json`](indexes/CroketAI-latest-plugins.json) es la lista más reciente. Se usa cuando no hay una para tu versión.
 - La carpeta `manifests` guarda la ficha de cada extensión.
+- La carpeta `skills` guarda las instrucciones de las extensiones de tipo `Skill`.
+
+Para que CroketAI instale una extensión, su ficha tiene que estar completa:
+
+| Tipo | Qué necesita |
+| --- | --- |
+| `Skill` | `contentUrl`, la dirección de su `SKILL.md` en este repositorio, y `contentSha256`, su huella |
+| `McpServer` | `command`, el programa que abre, con `mcpArguments`; o `mcpTransport` con el valor `Http` y `baseUrl` |
+| `HttpApi` | `baseUrl`, que empiece por https, y `endpoints` |
+
+Al cambiar el contenido hay que subir la versión en la ficha y en los dos índices. Si cambia sin subirla, CroketAI no lo aplica.
 
 La biblioteca [Crkw.Plugins](https://github.com/croketworld/Crkw.Plugins) sabe leer este catálogo.
 
@@ -49,7 +60,7 @@ Creado por [CroketWorld](https://croket.tech). El repositorio no incluye una lic
 
 This repository is the catalogue of extensions for CroketAI. It contains a list of plugins and a file with the details of each one.
 
-> **In preparation.** CroketAI cannot be downloaded yet. Only the descriptions are here; the extensions include no code.
+> **In preparation.** CroketAI cannot be downloaded yet. The exporter and the reviewer already have content; the other two only have their description.
 
 [Extensions](#en-extensions) · [How it works](#en-how-it-works) · [Credits and licence](#en-licence)
 
@@ -71,6 +82,17 @@ This repository is the catalogue of extensions for CroketAI. It contains a list 
 - [`indexes/CroketAI-1.0.0-plugins.json`](indexes/CroketAI-1.0.0-plugins.json) is the list for a specific version.
 - [`indexes/CroketAI-latest-plugins.json`](indexes/CroketAI-latest-plugins.json) is the latest list. It is used when there is none for your version.
 - The `manifests` folder holds each extension's file.
+- The `skills` folder holds the instructions of the `Skill` extensions.
+
+For CroketAI to install an extension, its file must be complete:
+
+| Kind | What it needs |
+| --- | --- |
+| `Skill` | `contentUrl`, the address of its `SKILL.md` in this repository, and `contentSha256`, its fingerprint |
+| `McpServer` | `command`, the program it opens, with `mcpArguments`; or `mcpTransport` set to `Http` and `baseUrl` |
+| `HttpApi` | `baseUrl`, starting with https, and `endpoints` |
+
+When the content changes, raise the version in the file and in both indexes. If it changes without a new version, CroketAI does not apply it.
 
 The [Crkw.Plugins](https://github.com/croketworld/Crkw.Plugins) library can read this catalogue.
 
