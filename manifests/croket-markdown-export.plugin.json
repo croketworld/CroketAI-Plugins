@@ -1,9 +1,14 @@
 {
   "id": "croket-markdown-export",
   "name": "Exportador Markdown/PDF",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "kind": "Skill",
   "description": "Exporta conversaciones con índice y formato de código resaltado.",
   "author": "CroketWorld",
-  "chatCommands": ["/export-md", "/export-pdf"]
+  "chatCommands": [
+    "/export-md",
+    "/export-pdf"
+  ],
+  "contentUrl": "https://raw.githubusercontent.com/croketworld/CroketAI-Plugins/main/skills/croket-markdown-export/SKILL.md",
+  "contentSha256": "12e80245c3a3db6f79bb4fa3d178727375732a24ff419f431cbe6ae59992a048"
 }

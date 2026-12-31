@@ -1,9 +1,14 @@
 {
   "id": "croket-git-review",
   "name": "Revisor Git Local",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "kind": "Skill",
   "description": "Analiza diffs locales y sugiere mensajes de commit deterministas.",
   "author": "CroketWorld",
-  "chatCommands": ["/git-review", "/git-commit-msg"]
+  "chatCommands": [
+    "/git-review",
+    "/git-commit-msg"
+  ],
+  "contentUrl": "https://raw.githubusercontent.com/croketworld/CroketAI-Plugins/main/skills/croket-git-review/SKILL.md",
+  "contentSha256": "002935c9137ee580b831c1f74bf9bc454a8bba712b5a4c3ebd978c3d1bf46281"
 }
